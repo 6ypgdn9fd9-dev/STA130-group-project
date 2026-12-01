@@ -91,7 +91,7 @@ pct_renters_30plus_shelter: Percentage of renter households in each neighbourhoo
 
 
 
-## Question #1: \[Name - Question Statement\]
+## Question #1: Beckett Liu - Is there an association between education levels and median household income?
 
 Across Toronto’s 158 neighbourhoods, is post-secondary education associated with an increase in median household income and a decrease in the percentage of residents with low income?
 This question connects to the overarching theme by examining how higher education may impact the income and living standards of residents in Toronto.
@@ -104,10 +104,6 @@ Variables used:
 Degree percentage: percentage of residents aged 25–64 with a university degree; the variable is created by adding the percentage of only bachelor’s degrees, master’s degrees, doctorate degrees, and medicine degrees.
 Median household income: median household income in Canadian dollars.
 Low income percentage: percentage of residents classified as “low income” by the after-tax Low-income Measure.
-
-**New variables/groups defined:**
-
--   \[Any created variables\]
 
 ## Q1: Visualization
 
@@ -132,11 +128,13 @@ ggplot(
   geom_smooth(
     method = "lm", formula = y ~ x,
     se = FALSE, ) +
+  coord_cartesian(ylim = c(0, 250000)) +
 
   labs(
     title = "University education and household income",
     x = "Residents aged 25–64 with a university degree (%)",
     y = "Median annual household income (CA$)",
+    caption = "Y-axis limited to $250,000 reduce the visual impact of extreme outliers."
     ) 
 # Plot 2
 ggplot(
@@ -177,7 +175,7 @@ toronto |>
   )
 ```
 
-Insights for Q1
+## Insights for Q1
 Neighbourhoods with a higher percentage of university graduates were typically associated with higher median household incomes, as shown by the positive sloped regression line.
 There is a high spread of incomes throughout the neighbourhoods with similar degree percentages, suggesting that there are many other factors that influence median income.
 The relationship between university education and the percentage of residents with low income was weak, with a nearly flat regression line.
