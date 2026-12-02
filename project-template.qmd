@@ -157,21 +157,22 @@ ggplot(
 
 ```{r q1-table}
 toronto |>
-  select(degree_pct, median_household_income, low_income_pct) |>
-  pivot_longer(
-    cols = everything(),
-    names_to = "Variable",
-    values_to = "Value"
+  mutate(
+    education_group = factor(
+      ntile(degree_pct, 3),
+      labels = c("Low Education", "Medium Education", "High Education")
+    )
   ) |>
-  group_by(Variable) |>
+  group_by(education_group) |>
   summarise(
-    Count = 158,
-    Mean = round(mean(Value), 2),
-    Median = round(median(Value), 2),
-    SD = round(sd(Value), 2)
+    Neighbourhoods = n(),
+    `Average Degree Percentage (%)` = round(mean(degree_pct), 2),
+    `Average Median Household Income (CA$)` = round(mean(median_household_income), 2),
+    `Average Low-Income Percentage (%)` = round(mean(low_income_pct), 2)
   ) |>
+  rename(`Education Group` = education_group) |>
   knitr::kable(
-    caption = "Summary of Education and Income Across Toronto Neighbourhoods"
+    caption = "Average Income and Low-Income Rates Across Education Groups"
   )
 ```
 
