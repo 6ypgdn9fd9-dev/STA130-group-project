@@ -169,8 +169,8 @@ Knowing whether rent or income better predicts which neighbourhoods have the mos
 
 ## Q2: Variables & Approach
 Variables used
-Outcome Variable: Housing stress (pct_renters_30plus_shelter), the percentage of renters in each neighbourhood who spend 30% or more of their income on housing
-Predictors: Median household income (median_household_income), Median monthly rent (median_monthly_rent)
+Outcome Variable: Housing stress, the percentage of renters in each neighbourhood who spend 30% or more of their income on housing
+Predictors: Median household income, Median monthly rent
 New variables/groups defined:
 income_group, a three-level grouping of neighbourhoods by median household income: Low (below $76,500), Middle ($76,500 to below $94,750) and High ($94,750 and above)
 
