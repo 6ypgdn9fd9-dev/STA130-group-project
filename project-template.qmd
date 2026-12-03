@@ -342,6 +342,7 @@ p2 <- Q4_data |> ggplot(aes(x = factor(income_group), y = overdose_rate_2025)) +
          y = "Police-attended calls per 100,000 residents", 
          x = "Income group", 
          caption = "Y-axis limited to 200; (a few higher values are not shown.)")
+grid.arrange(p1, p2, ncol = 2)
 ```
               
 ## Q4: Summary Table
