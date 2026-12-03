@@ -359,7 +359,11 @@ Q4_data |>
 ```
 
 ## Insights for Q4
-The results are seen to be quite intresting, the Lowest income neighbourhoods had the highest suicide related rate, seen with a results of 321.8 compared to 211.4 in the highest income group with close to double the median overdose rate. There was the clearest difference between lowest and high income neighbourhoods whereas the middle 50% had the most similar results. The overlap between groups show that there could be an association however there could be other stronger assoications present. 
+**Suicide-related calls:** The Lowest income neighbourhoods had the highest suicide related median rate with a findings of 321.8 per 100,000 residents; this is much higher compared to the findings in the highest income group which has a findings of 211.4 per 100,000 residents. These two contrasts have around a 1.5x difference. The two middle income groups have a findings of 252.1 and 275.2. 
+
+**Overdose calls:** The overdose gap for the Lowest income group had a median rate of 51.6 per 100,000 residence; which is around double the highest income group which has around 25.4. The middle groups had 39.4 and 45.6 
+
+**Overall findings:** Both of the rates were found to be highest in the lowest-income group and lowest in the highest income group. It is important to note that the pattern was not completely in unision, as the upper middle group had higher rates than the lower middle group on both of the measures. There is also overlap alot on the boxplots. 
 
 ## Overall Limitations
 
