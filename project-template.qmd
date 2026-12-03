@@ -130,13 +130,13 @@ p1q1 <- ggplot(
     method = "lm", formula = y ~ x,
     se = FALSE, ) +
   coord_cartesian(ylim = c(0, 250000)) +
-
   labs(
-    title = "University education and household income",
-    x = "Residents aged 25–64 with a university degree (%)",
-    y = "Median annual household income (CA$)",
-    caption = "Y-axis limited to $250,000 reduce the visual impact of extreme outliers."
-    ) 
+    title = "University education\nand household income",
+    x = "Residents aged 25–64 with a\nuniversity degree (%)",
+    y = "Median annual household\nincome (CA$)",
+    caption = "Y-axis limited to $250,000\nreduce the visual impact of\nextreme outliers."
+  )
+
 # Plot 2
 p2q1 <- ggplot(
   toronto,
@@ -147,10 +147,11 @@ p2q1 <- ggplot(
     method = "lm", formula = y ~ x,
     se = FALSE) +
   labs(
-    title = "University education and low income",
-    x = "Residents aged 25–64 with a university degree (%)",
+    title = "University education\nand low income",
+    x = "Residents aged 25–64 with a\nuniversity degree (%)",
     y = "Residents with low income (%)",
   )
+
 grid.arrange(p1q1, p2q1, ncol = 2)
 ```
 
