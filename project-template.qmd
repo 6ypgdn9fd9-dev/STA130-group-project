@@ -184,8 +184,6 @@ The relationship between university education and the percentage of residents wi
 Overall, a higher percent of university degrees in a neighborhood was associated with a higher neighbourhood median income; however, the association to low-income percentages is minimal.
 As a remark, these results do not prove that earning a degree causes higher income or prevents low income, as they are associations.
 
-Limitations:
-We only know the percentage of people with a degree. This limits our information because some degrees may be associated with a higher income than others, so it is not a good basis for deciding on getting a degree, since the field of the degree matters.
 
 ## Question #2: Jocelyn Yao - To what extent are neighbourhood median household income and median monthly rent associated with the percentage of renters spending above 30% of income on housing?
 
@@ -258,9 +256,6 @@ q2_data |>
 2.the higher the rent, the larger the share of stressed renters.
 3.A few high-rent neighbourhoods are exceptions, with lower stress than expected.
 4.These are patterns across neighbourhoods, not proof that rent causes housing stress.
-
-Limitations:
-We only know neighbourhood averages, so the results do not describe individual renters. Income also covers all households while housing stress covers renters only, so the two measures do not describe exactly the same people.
 
 ## Question #3: Emily Chen - Income Disparities and Green Space Distribution
 Do neighbourhoods with higher median household incomes have a greater percentage of parkland, and does this relationship vary with population density?
@@ -443,11 +438,13 @@ Q4_data |>
 
 ## Overall Limitations
 
-**Data Limitations:**
+Q1: We only know the percentage of people with a degree. This limits our information because some degrees may be associated with a higher income than others, so it is not a good basis for deciding on getting a degree, since the field of the degree matters.
 
--   A limitation present in the data compared is the different years they were taken and observed. Both response variables (Suicide_related_rate_2025, overdose_rate_2025) are taken from 2025; however the explanatary values (median_household_income) has been taken from 2020. 
-- A limitation that arises from median_household_income is this is the first year of the pandemic of COVID-19.
--   Parkland percentage measures the proportion of neighbourhood land designated as parkland, rather than park quality, proximity, or actual accessibility.
+Q2: We only know neighbourhood averages, so the results do not describe individual renters. Income also covers all households while housing stress covers renters only, so the two measures do not describe exactly the same people.
+
+Q3: Parkland percentage measures the proportion of neighbourhood land designated as parkland, rather than park quality, proximity, or actual accessibility.
+
+Q4: A limitation present in the data compared is the different years they were taken and observed. Both response variables (Suicide_related_rate_2025, overdose_rate_2025) are taken from 2025; however the explanatary values (median_household_income) has been taken from 2020. 
 
 **Future Directions:**
 
