@@ -85,8 +85,8 @@ pct_renters_30plus_shelter: Percentage of renter households in each neighbourhoo
 **Data Wrangling:**
 
 -   \[Any transformations, new variables created\]
--   Created `population_density` by dividing `population` by `neighbourhood_area_km2`.
--   Created `density_group` using three approximately equal-sized groups (low, medium, high), based on neighbourhood population-density ranks.
+-   Calculated population density by dividing neighbourhood population by its geographic area in square kilometres.
+-   Divided neighbourhoods into three approximately equal-sized population-density groups: low, medium, and high.
 -   Created 'income_group' from median_household_income using fixed cutoffs: low: below $76,500; middle: $76,500 to below $94,750; high: $94,750 and above.
 
 
@@ -257,66 +257,122 @@ q2_data |>
 ## Question #3: Emily Chen - Income Disparities and Green Space Distribution
 Do neighbourhoods with higher median household incomes have a greater percentage of parkland, and does this relationship vary with population density?
 
+**Why should the City of Toronto care?**
+
+Understanding how parkland distribution varies with income and population density help identify neighbourhoods with limited green space and better prioritize future parkland investments.
+
 ## Q3: Variables & Approach
 **Variables used:**
 
-- `median_household_income` — explanatory variable.
-- `pct_parkland` — response variable.
-- `population_density` — additional explanatory variable calculated from population and neighbourhood area.
+- Median household income (CAD) - explanatory variable.
+- Parkland (% of neighbourhood area) - response variable.
+- Population density (residents per square kilometre) - additional explanatory variable.
 
 **New variables/groups defined:**
 
-- `population_density = population / neighbourhood_area_km2` (people/km²).
-- `density_group` — low, medium, and high population density, formed by dividing the 158 neighbourhoods into three approximately equal-sized groups.
+- Population density = Population / Neighbourhood area.
+- Population-density groups: low, medium, and high, formed by dividing the 158 neighbourhoods into three approximately equal-sized groups.
 
-**Approach:** We compare income and parkland percentages with a scatterplot, using colour and separate fitted lines for density groups. We summarize group sizes, average income, and average parkland, and calculate Pearson correlations to describe overall linear associations. These are observational neighbourhood-level associations, not causal effects.
+**Approach:** We use three side-by-side scatterplots with fitted trend lines to compare the relationship between income and parkland across population-density groups. Group averages and correlation coefficients summarize the direction and strength of these relationships.
 
 ## Q3: Visualization
 
-```{r q3-plot}
+```{r q3-plot, fig.width=10, fig.height=4.2, out.width="100%"}
 q3_data |>
   ggplot(aes(x = median_household_income,
              y = pct_parkland,
              colour = density_group)) +
-  geom_point(alpha = 0.75, size = 1.8) +
-  geom_smooth(method = "lm", se = FALSE, linewidth = 0.8) +
-  scale_x_continuous(labels = scales::label_dollar()) +
-  labs(
-    title = "Household Income and Parkland in Toronto",
-    subtitle = "Neighbourhoods grouped by population density",
-    x = "Median household income (CAD)",
-    y = "Neighbourhood land classified as parkland (%)",
-    colour = "Population density"
+  geom_point(alpha = 0.75, size = 2) +
+  geom_smooth(method = "lm", formula = y ~ x,
+              se = FALSE, linewidth = 0.9) +
+  facet_wrap(
+    ~ density_group,
+    nrow = 1,
+    labeller = as_labeller(c(
+      Low = "Low density",
+      Medium = "Medium density",
+      High = "High density"
+    ))
   ) +
-  theme_minimal() +
-  theme(legend.position = "bottom")
+  scale_x_continuous(
+    breaks = c(50000, 75000, 100000, 150000, 200000),
+    labels = scales::label_dollar(
+      scale = 0.001, suffix = "k"
+    )
+  ) +
+  coord_transform(x = "log10") +
+  labs(
+    x = "Median household income (CAD, log scale)",
+    y = "Parkland (%)",
+    caption = "All observations retained; trend lines fitted using original income values."
+  ) +
+  theme_minimal(base_size = 13) +
+  theme(
+    legend.position = "none",
+    strip.text = element_text(face = "bold"),
+    panel.spacing = grid::unit(1, "lines"),
+    axis.text.x = element_text(angle = 45, hjust = 1),
+    plot.margin = margin(10, 15, 10, 15),
+    plot.caption = element_text(size = 9)
+  )
 ```
 
 ## Q3: Summary Table
 
 ```{r q3-table}
 q3_data |>
-  group_by(density_group) |>
+  group_by(`Population density` = density_group) |>
   summarise(
-    `Number of neighbourhoods` = n(),
-    `Mean household income (CAD)` = round(mean(median_household_income), 0),
-    `Mean parkland (%)` = round(mean(pct_parkland), 2),
-    `Median parkland (%)` = round(median(pct_parkland), 2),
+    `Count` = n(),
+    `Mean income (CAD)` =
+      round(mean(median_household_income), 0),
+    `Mean parkland (%)` =
+      round(mean(pct_parkland), 2),
+    `Correlation` =
+      round(cor(median_household_income, pct_parkland), 2),
     .groups = "drop"
   ) |>
-  kable(caption = "Income and Parkland by Population-Density Group")
+  kable(
+    caption = "Income and Parkland by Population Density"
+  )
 ```
-
 ## Insights for Q3
 
 ```{r q3-correlations, include=FALSE}
-q3_income_r <- cor(q3_data$median_household_income, q3_data$pct_parkland)
-q3_density_r <- cor(q3_data$population_density, q3_data$pct_parkland)
+q3_income_r <- cor(
+  q3_data$median_household_income,
+  q3_data$pct_parkland
+)
+
+q3_density_r <- cor(
+  q3_data$population_density,
+  q3_data$pct_parkland
+)
+
+q3_group_stats <- q3_data |>
+  group_by(density_group) |>
+  summarise(
+    mean_parkland = mean(pct_parkland),
+    mean_income = mean(median_household_income),
+    correlation = cor(median_household_income, pct_parkland),
+    .groups = "drop"
+  )
+
+q3_direction <- function(group) {
+  r <- q3_group_stats$correlation[
+    q3_group_stats$density_group == group
+  ]
+  if (r > 0) "positive" else if (r < 0) "negative" else "flat"
+}
 ```
 
-The overall Pearson correlation between median household income and parkland percentage is approximately **0.038** which means almost no linear association across Toronto's 158 neighbourhoods, so data can not support that higher-income neighbourhoods always have more parkland.
+- **Overall relationship:** Household income has almost no linear association with parkland (r = `r round(q3_income_r, 2)`), while population density has a weak negative association with parkland (r = `r round(q3_density_r, 2)`).
 
-Population density is more relevant to parkland distribution since the overall correlation between population density and parkland percentage is approximately **−0.229**, a weak negative linear association. In the three density groups, low-density neighbourhoods have approximately **13.53%** parkland on average, compared with **9.95%** in medium-density neighbourhoods and **7.81%** in high-density neighbourhoods, mean household income also declines across these three groups (approximately **$96,885**, **$89,500**, and **$80,360**, respectively). These group comparisons are descriptive, the scatterplot's separate fitted lines can help exploring whether the income–parkland association is different within each density category.
+- **Differences across density groups:** The relationship between income and parkland is weakly `r q3_direction("Low")` in low-density neighbourhoods, `r q3_direction("Medium")` in medium-density neighbourhoods, and `r q3_direction("High")` in high-density neighbourhoods.
+
+- **Influential observation:** One unusually high-income neighbourhood pulls the low-density trend line upward, making the positive relationship appear stronger.
+
+- **Role of population density:** Low-density neighbourhoods are both wealthier and have more parkland on average than medium- and high-density neighbourhoods. This suggests that population density is more closely associated with parkland distribution than income alone.
 
 
 ## Question #4: Alex Ordonez - Do lower income neighbourhoods in Toronto have an association of higher rates of suicide and overdose related incidents? 
@@ -383,6 +439,7 @@ Q4_data |>
 
 -   A limitation present in the data compared is the different years they were taken and observed. Both response variables (Suicide_related_rate_2025, overdose_rate_2025) are taken from 2025; however the explanatary values (median_household_income) has been taken from 2020. 
 - A limitation that arises from median_household_income is this is the first year of the pandemic of COVID-19.
+-   Parkland percentage measures the proportion of neighbourhood land designated as parkland, rather than park quality, proximity, or actual accessibility.
 
 **Future Directions:**
 
