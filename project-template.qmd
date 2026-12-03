@@ -328,7 +328,7 @@ Q4_data <- neighbourhoods |>
         income_group = factor(income_group,
                               levels = c("Lowest 25%", "Lower Middle", "Upper Middle", "Highest 25%")))
 
-Q4_data |> ggplot(aes(x = factor(income_group), y = suicide_related_rate_2025)) + 
+p1 <- Q4_data |> ggplot(aes(x = factor(income_group), y = suicide_related_rate_2025)) + 
     geom_boxplot(color = "black", fill = "gray") + 
     coord_cartesian(ylim = c(0, 800)) +
     labs(title = "Suicide-Related Calls by Income Group",
@@ -336,7 +336,7 @@ Q4_data |> ggplot(aes(x = factor(income_group), y = suicide_related_rate_2025)) 
          x = "Income group", 
          caption = "Y-axis limited to 800; (a few higher values are not shown.)") 
 
-Q4_data |> ggplot(aes(x = factor(income_group), y = overdose_rate_2025)) + 
+p2 <- Q4_data |> ggplot(aes(x = factor(income_group), y = overdose_rate_2025)) + 
     geom_boxplot(color = "black", fill = "gray") + 
     labs(title = "Overdose Calls by Income Group",
          y = "Police-attended calls per 100,000 residents", 
