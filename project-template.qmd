@@ -4,7 +4,7 @@ subtitle: "Project subtitle (if applicable)"
 author: "Emily Chen, Alex Ordonez, Jocelyn Yao, Beckett Liu| Group #E"
 date: 11/23/2026
 format:
-  beamer:
+  beamer:hi
     theme: Madrid
     colortheme: default
     fonttheme: serif
