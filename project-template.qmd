@@ -235,10 +235,7 @@ q2_data |>
   ) |>
   kable(caption = "Comparison of Housing Stress by Income Group")
 ```
-
-
-## Insights for Q2
-
+Insights for Q2
 1.Housing stress is similar in every income group, about  40% of renters spend 30% or more of their income on housing.
 2.the higher the rent, the larger the share of stressed renters.
 3.A few high-rent neighbourhoods are exceptions, with lower stress than expected.
