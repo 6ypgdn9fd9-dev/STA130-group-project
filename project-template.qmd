@@ -58,14 +58,7 @@ neighbourhoods <- toronto
 
 **Key Variables:**
 
-**Median household income:** the yearly household income in the neighbourhood in 2020.
-**Degree %**: percentage of residents aged 25-64 with a university degree. 
-**Low income %:** percentage of residents whose after tax household income is under Statistics Canada's Low-income Measure.
-**Parkland %:** percentage of the neighbourhood's land that is parkland. 
-**Median monthly rent:** the middle monthly rent paid by renter households.
-**Housing stress %:** percentage of renter households spending 30% or more of their income on housing costs.
-**Suicide related rate (2025):** police attended suicide related calls per 100,000 residents. 
-**Overdose rate (2025):** police attended overdose calls per 100,000 residents.
+- **Median household income:** the yearly household income in the neighbourhood in 2020.
 
 **Data Wrangling:**
 
