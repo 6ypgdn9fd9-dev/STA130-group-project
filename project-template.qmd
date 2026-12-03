@@ -319,14 +319,14 @@ overdose_rate_2025 - response variable
 Approach: The approach taken for this question was spliting all of Torontos 158 neighbourhoods into different income groups (quatiles) which was based on their median household income in 2020. Then, these groups were compared to both suicide and overdose rates across the neighbourhoods in the year 2025. These groups were compared using boxplots, summarizing the number of neighbourhoods and the mediate rate in each group. Medians were used becuase some naighbourhoods have a higher rate which would artifically pull averages up. 
 
 ## Q4: Visualization
-```{r q4-plots}
+```{r q4-plots, fig.width=10, fig.height=4, out.width="100%"}
 Q4_data <- neighbourhoods |> 
   mutate(income_group = case_when(median_household_income <= 76500 ~ "Lowest 25%",
                                   median_household_income <= 84500 ~ "Lower Middle", 
                                   median_household_income <= 94750 ~ "Upper Middle", 
                                   TRUE ~ "Highest 25%"), 
         income_group = factor(income_group,
-                              levels = c("Lowest 25%, "Lower Middle", "Upper Middle", "Highest 25%")))
+                              levels = c("Lowest 25%", "Lower Middle", "Upper Middle", "Highest 25%")))
 
 Q4_data |> ggplot(aes(x = factor(income_group), y = suicide_related_rate_2025)) + 
     geom_boxplot(color = "black", fill = "gray") + 
