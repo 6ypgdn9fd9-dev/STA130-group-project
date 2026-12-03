@@ -371,8 +371,8 @@ q3_direction <- function(group) {
 
 - **Role of population density:** Low-density neighbourhoods are both wealthier and have more parkland on average than medium- and high-density neighbourhoods. This suggests that population density is more closely associated with parkland distribution than income alone.
 
-
-## Question #4: Alex Ordonez - Do lower income neighbourhoods in Toronto have an association of higher rates of suicide and overdose related incidents? 
+## Question #4: Alex Ordonez - Income disparities and association of higher rates of suicide and overdose incidents. 
+This question examines whether lower income is linked to worst health and safety outcomes in terms of suicide and overdose incidents in a neighborhood. The city of Toronto could see this information as crucial as it allows insight into knowing which neighborhoods have higher suicide and overdose related incidents helping which areas need higher levels of mental health services, support groups, etc. 
 
 ## Q4: Variables & Approach
 Variables used: 
@@ -446,3 +446,7 @@ Q4: A limitation present in the data compared is the different years they were t
 2.Housing stress is similar across income groups, but rises with rent.
 3.Income has almost no relationship with parkland. Density matters more
 4.Lower-income neighbourhoods have higher suicide-related and overdose rates.
+
+References: 
+City of Toronto Open Data Portal
+Generative AI was used to help with organization of code and simplification of code, alongside gramatical corrections for written explanations. 
