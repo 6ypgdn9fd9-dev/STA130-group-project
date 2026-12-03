@@ -221,7 +221,7 @@ p_income <- ggplot(q2_data,
   labs(title = "Housing Stress vs. Median Household Income",
        x = "Median household income ($)",
        y = "% of renters spending 30%+ on housing",
-       caption = "Each point is one of Toronto's 158 neighbourhoods. The line shows the overall trend.")
+       caption = "Each point represents one Toronto neighbourhood.")
 
 p_rent <- ggplot(q2_data,
        aes(x = median_monthly_rent,
@@ -232,7 +232,7 @@ p_rent <- ggplot(q2_data,
        x = "Median monthly rent ($)",
        y = "% of renters spending 30%+ on housing",
        colour = "Income group",
-       caption = "Each point is one neighbourhood, coloured by income group. The line shows the overall trend.")
+       caption = "Points are coloured by income group.")
 
 grid.arrange(p_income, p_rent, ncol = 2)
 ```
