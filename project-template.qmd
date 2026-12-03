@@ -4,7 +4,7 @@ subtitle: "Project subtitle (if applicable)"
 author: "Emily Chen, Alex Ordonez, Jocelyn Yao, Beckett Liu| Group #E"
 date: 11/23/2026
 format:
-  beamer:hi
+  beamer:
     theme: Madrid
     colortheme: default
     fonttheme: serif
@@ -200,12 +200,15 @@ income_group: each neighbourhood is labelled Low (below $76,500), Middle ($76,50
 Approach: We compare housing stress with income and with rent using two scatterplots, with points coloured by income group and one overall trend line on each. We summarize the number of neighbourhoods in each income group and the mean, median, and maximum percentage of renters spending 30%+ on housing.
 
 ## Q2: Visualization
+
 ```{r q2-plots, fig.width=11, fig.height=4.5, out.width="100%"}
 q2_data <- neighbourhoods |>
-  mutate(income_group = case_when(
-    median_household_income < 76500 ~ "Low",
-    median_household_income < 94750 ~ "Middle",
-    TRUE ~ "High"))
+  mutate(income_group = factor(
+    case_when(
+      median_household_income < 76500 ~ "Low",
+      median_household_income < 94750 ~ "Middle",
+      TRUE ~ "High"),
+    levels = c("Low", "Middle", "High")))
 
 p_income <- ggplot(q2_data,
        aes(x = median_household_income,
@@ -217,7 +220,7 @@ p_income <- ggplot(q2_data,
        y = "% of renters spending 30%+ on housing",
        caption = "Each point is one of Toronto's 158 neighbourhoods. The line shows the overall trend.")
 
-p_rent <-ggplot(q2_data,
+p_rent <- ggplot(q2_data,
        aes(x = median_monthly_rent,
            y = pct_renters_30plus_shelter)) +
   geom_point(aes(colour = income_group), size = 2, alpha = 0.8) +
@@ -225,15 +228,17 @@ p_rent <-ggplot(q2_data,
   labs(title = "Housing Stress vs. Median Monthly Rent",
        x = "Median monthly rent ($)",
        y = "% of renters spending 30%+ on housing",
+       colour = "Income group",
        caption = "Each point is one neighbourhood, coloured by income group. The line shows the overall trend.")
 
 grid.arrange(p_income, p_rent, ncol = 2)
 ```
 
 ## Q2: Summary Table
+
 ```{r q2-table}
 q2_data |>
-  group_by(income_group) |>
+  group_by(`Income group` = income_group) |>
   summarise(
     `Number of neighbourhoods` = n(),
     `Mean (%)` = round(mean(pct_renters_30plus_shelter, na.rm = TRUE), 1),
@@ -244,14 +249,13 @@ q2_data |>
   kable(caption = "Comparison of Housing Stress by Income Group")
 ```
 
+
 ## Insights for Q2
 
 1.Housing stress is common in every income group, about 37% to 40% of renters spend 30%+ of their income on housing.
-2.The groups are close together (mean: High 39.6%, Middle 39.2%, Low 37.3%), so low-income neighbourhoods do not have a higher share of stressed renters on average.
-3.The single highest value is in a low-income neighbourhood (61.7%, compared with 48.8% in the High group), so a few low-income neighbourhoods are much worse off than the rest.
-- [Rent: describe the right plot, e.g. "Neighbourhoods with higher rent tend to have a higher / lower / similar share of stressed renters."]
-- One possible reason (not tested here): neighbourhood income covers all households, but this measure covers renters only, and renters in higher-income neighbourhoods may also pay higher rents.
-- These are neighbourhood-level associations. They do not show that income or rent causes housing stress.
+2.the higher the rent, the larger the share of renters spending 30%+ of income on housing.
+3.A few high-rent neighbourhoods are exceptions, with lower stress than expected.
+4.These are patterns across neighbourhoods, not proof that rent causes housing stress.
 
 
 ## Question #3: Emily Chen - Income Disparities and Green Space Distribution
