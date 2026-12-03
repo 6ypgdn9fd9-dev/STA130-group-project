@@ -70,18 +70,18 @@ neighbourhoods <- toronto
 
 ## Question #1: Beckett Liu - Is there an association between education levels and median household income?
 
-Across Toronto’s 158 neighbourhoods, is post-secondary education associated with an increase in median household income and a decrease in the percentage of residents with low income?
-This question connects to the overarching theme by examining how higher education may impact the income and living standards of residents in Toronto.
-This is important to the City of Toronto because it allows us to predict how important education is for increasing household income.
+- Across Toronto’s 158 neighbourhoods, is post-secondary education associated with an increase in median household income and a decrease in the percentage of residents with low income?
+- This question connects to the overarching theme by examining how higher education may impact the income and living standards of residents in Toronto.
+- This is important to the City of Toronto because it allows us to predict how important education is for increasing household income.
 
 ## Q1: Variables & Approach
 
 **Variables used:**
 
 Variables used:
-Degree percentage: percentage of residents aged 25–64 with a university degree; the variable is created by adding the percentage of only bachelor’s degrees, master’s degrees, doctorate degrees, and medicine degrees.
-Median household income: median household income in Canadian dollars.
-Low income percentage: percentage of residents classified as “low income” by the after-tax Low-income Measure.
+- Degree percentage: percentage of residents aged 25–64 with a university degree; the variable is created by adding the percentage of only bachelor’s degrees, master’s degrees, doctorate degrees, and medicine degrees.
+- Median household income: median household income in Canadian dollars.
+- Low income percentage: percentage of residents classified as “low income” by the after-tax Low-income Measure.
 
 ## Q1: Visualization
 
@@ -155,10 +155,10 @@ toronto |>
 ```
 
 ## Insights for Q1
-Neighbourhoods with a higher percentage of university graduates were typically associated with higher median household incomes, as shown by the positive sloped regression line.
-There is a high spread of incomes throughout the neighbourhoods with similar degree percentages, suggesting that there are many other factors that influence median income.
-The relationship between university education and the percentage of residents with low income was weak, with a nearly flat regression line.
-Overall, a higher percent of university degrees in a neighborhood was associated with a higher neighbourhood median income; however, the association to low-income percentages is minimal.
+- Neighbourhoods with a higher percentage of university graduates were typically associated with higher median household incomes, as shown by the positive sloped regression line.
+- There is a high spread of incomes throughout the neighbourhoods with similar degree percentages, suggesting that there are many other factors that influence median income.
+- The relationship between university education and the percentage of residents with low income was weak, with a nearly flat regression line.
+- Overall, a higher percent of university degrees in a neighborhood was associated with a higher neighbourhood median income; however, the association to low-income percentages is minimal.
 As a remark, these results do not prove that earning a degree causes higher income or prevents low income, as they are associations.
 
 
@@ -431,10 +431,10 @@ Q4: A limitation present in the data compared is the different years they were t
 
 ## Overall Conclusion
 
-1.Neighbourhoods with more university graduates have higher incomes, but a similar share of low-income residents.
-2.Housing stress is similar across income groups, but rises with rent.
-3.Income has almost no relationship with parkland. Density matters more
-4.Lower-income neighbourhoods have higher suicide-related and overdose rates.
+- 1.Neighbourhoods with more university graduates have higher incomes, but a similar share of low-income residents.
+- 2.Housing stress is similar across income groups, but rises with rent.
+- 3.Income has almost no relationship with parkland. Density matters more
+- 4.Lower-income neighbourhoods have higher suicide-related and overdose rates.
 
 References: 
 City of Toronto Open Data Portal
