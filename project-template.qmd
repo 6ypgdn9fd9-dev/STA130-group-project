@@ -194,10 +194,9 @@ Knowing whether rent or income better predicts which neighbourhoods have the mos
 
 ## Q2: Variables & Approach
 Variables used:
-median_household_income — the typical yearly household income in each neighbourhood.
-median_monthly_rent — the typical monthly rent paid by renters in each neighbourhood.
-pct_renters_30plus_shelter — the percentage of renters in each neighbourhood who spend 30% or more of their income on housing.
-
+median_household_income : the typical yearly household income in each neighbourhood.
+median_monthly_rent : the typical monthly rent paid by renters in each neighbourhood.
+pct_renters_30plus_shelter : the percentage of renters in each neighbourhood who spend 30% or more of their income on housing.
 New variables/groups defined:
 income_group: each neighbourhood is labelled Low (below $76,500), Middle ($76,500 to below $94,750) or High ($94,750 and above), based on its median household income.
 Approach: We compare housing stress with income and with rent using two scatterplots, each with an overall trend line. On the rent plot, points are coloured by income group. We then compare the number of neighbourhoods and the mean, median and maximum housing stress in each income group.
