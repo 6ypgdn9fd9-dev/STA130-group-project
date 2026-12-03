@@ -365,10 +365,10 @@ This question examines whether lower income is linked to worst health and safety
 
 ## Q4: Variables & Approach
 Variables used: 
-median_household_income - explanatory variable 
+median household income - explanatory variable 
 Income group (mutated) - explanatory variable this is a new variable created which splits median income into four different quatiles: "Lowest 25%", "Lower-middle", and "Highest 25%". 
-Suicide_related_rate_2025 - response variable 
-overdose_rate_2025 - response variable 
+Suicide related rate 2025 - response variable 
+overdose rate 2025 - response variable 
 
 Approach: The approach taken for this question was spliting all of Torontos 158 neighbourhoods into different income groups (quatiles) which was based on their median household income in 2020. Then, these groups were compared to both suicide and overdose rates across the neighbourhoods in the year 2025. These groups were compared using boxplots, summarizing the number of neighbourhoods and the mediate rate in each group. Medians were used becuase some naighbourhoods have a higher rate which would artifically pull averages up. 
 
@@ -427,7 +427,7 @@ Q2: We only know neighbourhood averages, so the results do not describe individu
 
 Q3: Parkland percentage measures the proportion of neighbourhood land designated as parkland, rather than park quality, proximity, or actual accessibility.
 
-Q4: A limitation present in the data compared is the different years they were taken and observed. Both response variables (Suicide_related_rate_2025, overdose_rate_2025) are taken from 2025; however the explanatary values (median_household_income) has been taken from 2020. 
+Q4: A limitation present in the data compared is the different years they were taken and observed. Both response variables (Suicide related rate 2025, overdose rate 2025) are taken from 2025; however the explanatary values (median household income) has been taken from 2020. 
 
 ## Overall Conclusion
 
