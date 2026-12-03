@@ -191,7 +191,7 @@ We only know the percentage of people with a degree. This limits our information
 ## Question #2: Jocelyn Yao - To what extent are neighbourhood median household income and median monthly rent associated with the percentage of renters spending above 30% of income on housing?
 
 Why would the City of Toronto care?  
-Knowing whether rent or income better predicts which neighbourhoods have the most stressed renters helps the City decide where affordable housing and rental support are most needed.
+Knowing whether rent or income better predicts which neighbourhoods have the most stressed renters helps the City decide where rental support are most needed.
 
 ## Q2: Variables & Approach
 Variables used:
@@ -201,7 +201,7 @@ pct_renters_30plus_shelter — the percentage of renters in each neighbourhood w
 
 New variables/groups defined:
 income_group: each neighbourhood is labelled Low (below $76,500), Middle ($76,500 to below $94,750) or High ($94,750 and above), based on its median household income.
-Approach: We compare housing stress with income and with rent using two scatterplots, with points coloured by income group and one overall trend line on each. We summarize the number of neighbourhoods in each income group and the mean, median, and maximum percentage of renters spending 30%+ on housing.
+Approach: We compare housing stress with income and with rent using two scatterplots, each with an overall trend line. On the rent plot, points are coloured by income group. We then compare the number of neighbourhoods and the mean, median and maximum housing stress in each income group.
 
 ## Q2: Visualization
 
@@ -256,11 +256,13 @@ q2_data |>
 
 ## Insights for Q2
 
-1.Housing stress is common in every income group, about 37% to 40% of renters spend 30%+ of their income on housing.
-2.the higher the rent, the larger the share of renters spending 30%+ of income on housing.
+1.Housing stress is similar in every income group, about  40% of renters spend 30% or more of their income on housing.
+2.the higher the rent, the larger the share of stressed renters.
 3.A few high-rent neighbourhoods are exceptions, with lower stress than expected.
 4.These are patterns across neighbourhoods, not proof that rent causes housing stress.
 
+Limitations:
+We only know neighbourhood averages, so the results do not describe individual renters. Income also covers all households while housing stress covers renters only, so the two measures do not describe exactly the same people.
 
 ## Question #3: Emily Chen - Income Disparities and Green Space Distribution
 Do neighbourhoods with higher median household incomes have a greater percentage of parkland, and does this relationship vary with population density?
@@ -455,11 +457,7 @@ Q4_data |>
 
 ## Overall Conclusion
 
-**Key Findings:**
-
--  Neighbourhoods with a higher percentage of university graduates tend to have higher median household incomes, but their link to the percentage of residents with low income is weak.
--   Housing stress was common in every income group, with about 37% to 40% of renters spending 30%+ of their income on housing. Low-income neighbourhoods did not have a higher average than high-income ones, although a few low-income neighbourhoods were much higher, for example some went up to 61.7%.
--   Median household income had almost no linear association with parkland (correlation of about 0.04). Population density mattered more: low-density neighbourhoods averaged about 13.5% parkland, compared with 9.9% in medium-density and 7.8% in high-density neighbourhoods.
-
--   Lower-income neighbourhoods had higher suicide-related and overdose rates. The lowest-income group had a median suicide-related rate of 321.8 vs. 211.4 in the highest-income group, and a median overdose rate of 51.6 vs. 25.4, about double.
-
+1.Neighbourhoods with more university graduates have higher incomes, but a similar share of low-income residents.
+2.Housing stress is similar across income groups, but rises with rent.
+3.Income has almost no relationship with parkland. Density matters more
+4.Lower-income neighbourhoods have higher suicide-related and overdose rates.
