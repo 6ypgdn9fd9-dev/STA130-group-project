@@ -58,24 +58,22 @@ neighbourhoods <- toronto
 
 **Key Variables:**
 
-median_household_income: Median annual household income in 2020 for Canadian dollars (quantitative).
-
-pct_parkland: Percentage of each neighbourhood's geographic area classified as parkland (quantitative).
-
-population_density: Residents per square kilometre (derived quantitative variable).
-
-median_monthly_rent: Median monthly rent paid by renter households in Canadian dollars (quantitative).
-
-pct_renters_30plus_shelter: Percentage of renter households in each neighbourhood spending 30% or more of their income on shelter costs (quantitative)
+**Median household income:** the yearly household income in the neighbourhood in 2020.
+**Degree %**: percentage of residents aged 25-64 with a university degree. 
+**Low income %:** percentage of residents whose after tax household income is under Statistics Canada's Low-income Measure.
+**Parkland %:** percentage of the neighbourhood's land that is parkland. 
+**Median monthly rent:** the middle monthly rent paid by renter households.
+**Housing stress %:** percentage of renter households spending 30% or more of their income on housing costs.
+**Suicide related rate (2025):** police attended suicide related calls per 100,000 residents. 
+**Overdose rate (2025):** police attended overdose calls per 100,000 residents.
 
 **Data Wrangling:**
 
--   \
--   Calculated population density by dividing neighbourhood population by its geographic area in square kilometres.
--   Divided neighbourhoods into three approximately equal-sized population-density groups: low, medium, and high.
--   Created 'income_group' from median_household_income using fixed cutoffs: low: below $76,500; middle: $76,500 to below $94,750; high: $94,750 and above.
-
-
+- **degree %:** added the bachelor's, master's, doctorate and medicine degree percentages. 
+- **population density:** population divided by land area (residents per km squared)
+- **education groups:** three equal-sized groups (low, medium, high).
+- **Income group(Q2):** low: below 76,500$; middle: 76,500$ to below 94,750$: high: 94,750 and above. 
+- **Income groups (Q4):** Lowest 25% $76,500 or less; Lower Middle above $76,500 to $84,500; Upper Middle above $84,500 to $94,750; Highest 25% above $94,750. 
 
 ## Question #1: Beckett Liu - Is there an association between education levels and median household income?
 
