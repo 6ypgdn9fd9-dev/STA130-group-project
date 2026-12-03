@@ -52,7 +52,7 @@ neighbourhoods <- toronto
 
 **Target Population:** All 158 Toronto neighbourhoods, with each observation representing a neighbourhood instead of individual or household.
 
-**Audience:** The City of Toronto, urban planners, municipal policymakers, and residents interested in socioeconomic inequalities and equitable resource allocation.
+**Audience:** The City of Toronto, urban planners, policymakers, and people interested in socioeconomic resource allocation.
 
 ## Data Summary
 
