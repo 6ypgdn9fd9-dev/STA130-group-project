@@ -121,7 +121,7 @@ toronto <- read_csv("toronto_neighbourhoods_STA130.csv") |>
   )
 
 # Plot 1
-p1 <- ggplot(
+p1q1 <- ggplot(
   toronto,
   aes(x = degree_pct, y = median_household_income)
 ) +
@@ -138,7 +138,7 @@ p1 <- ggplot(
     caption = "Y-axis limited to $250,000 reduce the visual impact of extreme outliers."
     ) 
 # Plot 2
-p2 <- ggplot(
+p2q1 <- ggplot(
   toronto,
   aes(x = degree_pct, y = low_income_pct)
 ) +
@@ -151,7 +151,7 @@ p2 <- ggplot(
     x = "Residents aged 25–64 with a university degree (%)",
     y = "Residents with low income (%)",
   )
-grid.arrange(p1, p2, ncol = 2)
+grid.arrange(p1q1, p2q1, ncol = 2)
 ```
 
 ## Q1: Summary Table
