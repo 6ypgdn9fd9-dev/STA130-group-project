@@ -42,17 +42,6 @@ toronto <- readr::read_csv("toronto_neighbourhoods_STA130.csv", show_col_types =
 # Shared name for teammates using `neighbourhoods` in code.
 neighbourhoods <- toronto
 
-# Question 3: neighbourhood population density and density tertiles.
-q3_data <- toronto |>
-  mutate(population_density = population / neighbourhood_area_km2) |>
-  select(neighbourhood, median_household_income, pct_parkland,
-         population_density) |>
-  drop_na() |>
-  mutate(density_group = factor(
-    ntile(population_density, 3),
-    levels = c(1, 2, 3),
-    labels = c("Low", "Medium", "High")
-  ))
 ```
 
 ## Introduction
@@ -281,6 +270,17 @@ Understanding how parkland distribution varies with income and population densit
 ## Q3: Visualization
 
 ```{r q3-plot, fig.width=10, fig.height=4.2, out.width="100%"}
+q3_data <- toronto |>
+  mutate(population_density = population / neighbourhood_area_km2) |>
+  select(neighbourhood, median_household_income, pct_parkland,
+         population_density) |>
+  drop_na() |>
+  mutate(density_group = factor(
+    ntile(population_density, 3),
+    levels = c(1, 2, 3),
+    labels = c("Low", "Medium", "High")
+  ))
+
 q3_data |>
   ggplot(aes(x = median_household_income,
              y = pct_parkland,
