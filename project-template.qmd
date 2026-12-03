@@ -300,7 +300,7 @@ q3_data |>
       scale = 0.001, suffix = "k"
     )
   ) +
-  coord_transform(x = "log10") +
+  coord_trans(x = "log10") +
   labs(
     x = "Median household income (CAD, log scale)",
     y = "Parkland (%)",
