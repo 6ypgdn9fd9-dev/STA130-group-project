@@ -338,7 +338,7 @@ p1 <- Q4_data |> ggplot(aes(x = factor(income_group), y = suicide_related_rate_2
 
 p2 <- Q4_data |> ggplot(aes(x = factor(income_group), y = overdose_rate_2025)) + 
     geom_boxplot(color = "black", fill = "gray") + 
-    coord_cartesian(ylim = c(0, 800)) +
+    coord_cartesian(ylim = c(0, 200)) +
     labs(title = "Overdose Calls by Income Group",
          y = "Police-attended calls per 100,000 residents", 
          x = "Income group", 
