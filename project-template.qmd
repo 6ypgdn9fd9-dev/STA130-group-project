@@ -95,6 +95,7 @@ pct_renters_30plus_shelter: Percentage of renter households in each neighbourhoo
 
 Across Toronto’s 158 neighbourhoods, is post-secondary education associated with an increase in median household income and a decrease in the percentage of residents with low income?
 This question connects to the overarching theme by examining how higher education may impact the income and living standards of residents in Toronto.
+This is important to the City of Toronto because it allows us to predict how important education is for increasing household income.
 
 ## Q1: Variables & Approach
 
