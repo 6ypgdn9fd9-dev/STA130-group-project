@@ -190,6 +190,9 @@ We only know the percentage of people with a degree. This limits our information
 
 ## Question #2: Jocelyn Yao - To what extent are neighbourhood median household income and median monthly rent associated with the percentage of renters spending above 30% of income on housing?
 
+Why would the City of Toronto care?  
+Knowing whether rent or income better predicts which neighbourhoods have the most stressed renters helps the City decide where affordable housing and rental support are most needed.
+
 ## Q2: Variables & Approach
 Variables used:
 median_household_income — the typical yearly household income in each neighbourhood.
