@@ -79,9 +79,9 @@ neighbourhoods <- toronto
 **Variables used:**
 
 Variables used:
-- Degree percentage: percentage of residents aged 25–64 with a university degree; the variable is created by adding the percentage of only bachelor’s degrees, master’s degrees, doctorate degrees, and medicine degrees.
-- Median household income: median household income in Canadian dollars.
-- Low income percentage: percentage of residents classified as “low income” by the after-tax Low-income Measure.
+Degree percentage: percentage of residents aged 25–64 with a university degree; the variable is created by adding the percentage of only bachelor’s degrees, master’s degrees, doctorate degrees, and medicine degrees.
+Median household income: median household income in Canadian dollars.
+Low income percentage: percentage of residents classified as “low income” by the after-tax Low-income Measure.
 
 ## Q1: Visualization
 
