@@ -207,13 +207,13 @@ p_income <- ggplot(q2_data,
 p_rent <- ggplot(q2_data,
        aes(x = median_monthly_rent,
            y = pct_renters_30plus_shelter)) +
-  geom_point(aes(colour = income_group), size = 2, alpha = 0.8) +
+  geom_point(aes(shape = income_group), size = 2, alpha = 0.8) +
   geom_smooth(method = "lm", se = FALSE, colour = "black", linewidth = 0.8) +
   labs(title = "Housing Stress vs. Median Monthly Rent",
        x = "Median monthly rent ($)",
        y = "% of renters spending 30%+ on housing",
-       colour = "Income group",
-       caption = "Points are coloured by income group.")
+       shape = "Income group",
+       caption = "Points are shaped by income group.")
 
 grid.arrange(p_income, p_rent, ncol = 2)
 ```
