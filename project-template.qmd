@@ -448,12 +448,11 @@ Q3: Parkland percentage measures the proportion of neighbourhood land designated
 Q4: A limitation present in the data compared is the different years they were taken and observed. Both response variables (Suicide related rate 2025, overdose rate 2025) are taken from 2025; however the explanatary values (median household income) has been taken from 2020. 
 
 ## Overall Conclusion
+**Future Directions:**
 
-- Q1:Neighbourhoods with more university graduates have higher incomes, but a similar share of low-income residents.
-- Q2:Housing stress is similar across income groups, but rises with rent.
-- Q3:Income has almost no relationship with parkland. Density matters more
-- Q4:Lower-income neighbourhoods have higher suicide-related and overdose rates.
+- **Q1:** Include the field of degree, since some degrees lead to higher incomes than others.
+- **Q2:** Use household-level data and a measure of severe housing stress (50% or more of income on housing).
+- **Q3:** Measure park quality and access, not only the share of land that is parkland.
+- **Q4:** Use income data from the same year as the 2025 rates, and adjust for visitors, since rates can look inflated downtown.
 
-References: 
-City of Toronto Open Data Portal
-Generative AI was used to help with organization of code and simplification of code, alongside gramatical corrections for written explanations. 
+**Connection to Theme:** Lower-income neighbourhoods do not do worse on every measure. Income is linked to education and to suicide-related and overdose rates. Housing stress follows rent, and parkland follows population density. Income alone therefore does not decide living standards, and the City should look at it together with rent and density. These are patterns across neighbourhoods, not causes.
