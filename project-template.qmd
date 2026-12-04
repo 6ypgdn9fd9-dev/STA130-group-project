@@ -262,7 +262,6 @@ Understanding how parkland distribution varies with income and population densit
 - Population density = Population / Neighbourhood area.
 - Population-density groups: low, medium, and high, formed by dividing the 158 neighbourhoods into three approximately equal-sized groups.
 
-**Approach:** We use three side-by-side scatterplots with fitted trend lines to compare the relationship between income and parkland across population-density groups. Group averages and correlation coefficients summarize the direction and strength of these relationships.
 
 ## Q3: Visualization
 
