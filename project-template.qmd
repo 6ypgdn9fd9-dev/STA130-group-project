@@ -228,10 +228,10 @@ q2_data |>
   kable(caption = "Comparison of Housing Stress by Income Group")
 ```
 **Insights for Q2**
-- Housing stress is similar in every income group, about  40% of renters spend 30% or more of their income on housing.
-- the higher the rent, the larger the share of stressed renters.
-- A few high-rent neighbourhoods are exceptions, with lower stress than expected.
-- These are patterns across neighbourhoods, not proof that rent causes housing stress.
+- Housing stress is similar across all income groups, with about 40% of renters spending 30% or more of their income on housing.
+- Higher rent is generally associated with a larger share of renters experiencing housing stress.
+- Some high-rent neighbourhoods are exceptions, with lower housing stress than expected.
+- These findings show neighbourhood-level associations, not proof that rent causes housing stress.
 
 ## Question #3: Emily Chen - Income Disparities and Green Space Distribution
 Do neighbourhoods with higher median household incomes have a greater percentage of parkland, and does this relationship vary with population density?
