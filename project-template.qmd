@@ -184,7 +184,6 @@ As a remark, these results do not prove that earning a degree causes higher inco
 **New Variables/Groups Defined**
 **Income group:** Neighbourhoods divided into three groups based on median household income.
 
-**Approach**: We compare housing stress with income and with rent using two scatterplots, each with an overall trend line. On the rent plot, points are shown as different shapes by income group. We then compare the number of neighbourhoods and the mean, median and maximum housing stress in each income group.
 
 ## Q2: Visualization
 
