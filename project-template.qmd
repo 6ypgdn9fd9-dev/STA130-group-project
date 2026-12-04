@@ -183,7 +183,7 @@ As a remark, these results do not prove that earning a degree causes higher inco
 **New Variables/Groups Defined**
 **Income group:** Neighbourhoods divided into three groups based on median household income.
 
-**Approach**: We compare housing stress with income and with rent using two scatterplots, each with an overall trend line. On the rent plot, points are coloured by income group. We then compare the number of neighbourhoods and the mean, median and maximum housing stress in each income group.
+**Approach**: We compare housing stress with income and with rent using two scatterplots, each with an overall trend line. On the rent plot, points are shown as different shapes by income group. We then compare the number of neighbourhoods and the mean, median and maximum housing stress in each income group.
 
 ## Q2: Visualization
 
@@ -209,7 +209,8 @@ p_income <- ggplot(q2_data,
 p_rent <- ggplot(q2_data,
        aes(x = median_monthly_rent,
            y = pct_renters_30plus_shelter)) +
-  geom_point(aes(shape = income_group), size = 2, alpha = 0.8) +
+  geom_point(aes(shape = income_group), size = 3, alpha = 1) +
+  scale_shape_manual(values = c(16, 17, 15)) +
   geom_smooth(method = "lm", se = FALSE, colour = "black", linewidth = 0.8) +
   labs(title = "Housing Stress vs. Median Monthly Rent",
        x = "Median monthly rent ($)",
@@ -227,19 +228,19 @@ q2_data |>
   group_by(`Income group` = income_group) |>
   summarise(
     `Number of neighbourhoods` = n(),
-    `Mean (%)` = round(mean(pct_renters_30plus_shelter, na.rm = TRUE), 1),
-    `Median (%)` = round(median(pct_renters_30plus_shelter, na.rm = TRUE), 1),
+    `Mean rent ($)` = round(mean(median_monthly_rent, na.rm = TRUE), 0),
+    `Mean stress (%)` = round(mean(pct_renters_30plus_shelter, na.rm = TRUE), 1),
+    `Min (%)` = round(min(pct_renters_30plus_shelter, na.rm = TRUE), 1),
     `Max (%)` = round(max(pct_renters_30plus_shelter, na.rm = TRUE), 1),
     .groups = "drop"
   ) |>
-  kable(caption = "Comparison of Housing Stress by Income Group")
+  kable(caption = "Housing stress and rent by income group")
 ```
 **Insights for Q2**
 
 - Housing stress is similar across all income groups, with about 40% of renters spending 30% or more of their income on housing.
 - Higher rent is generally associated with a larger share of renters experiencing housing stress.
 - Some high-rent neighbourhoods are exceptions, with lower housing stress than expected.
-- These findings show neighbourhood-level associations, not proof that rent causes housing stress.
 
 ## Question #3: Emily Chen - Income Disparities and Green Space Distribution
 Do neighbourhoods with higher median household incomes have a greater percentage of parkland, and does this relationship vary with population density?
@@ -443,10 +444,10 @@ Q4: A limitation present in the data compared is the different years they were t
 
 ## Overall Conclusion
 
-- 1.Neighbourhoods with more university graduates have higher incomes, but a similar share of low-income residents.
-- 2.Housing stress is similar across income groups, but rises with rent.
-- 3.Income has almost no relationship with parkland. Density matters more
-- 4.Lower-income neighbourhoods have higher suicide-related and overdose rates.
+- Q1:Neighbourhoods with more university graduates have higher incomes, but a similar share of low-income residents.
+- Q2:Housing stress is similar across income groups, but rises with rent.
+- Q3:Income has almost no relationship with parkland. Density matters more
+- Q4:Lower-income neighbourhoods have higher suicide-related and overdose rates.
 
 References: 
 City of Toronto Open Data Portal
