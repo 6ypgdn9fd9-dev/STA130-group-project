@@ -173,24 +173,20 @@ As a remark, these results do not prove that earning a degree causes higher inco
 
 **Variables Used**
 
-- **Outcome variable:** Housing stress, measured as the percentage of renters spending 30% or more of their income on housing.
-- **Predictors:**
+**Outcome variable:** Housing stress, measured as the percentage of renters spending 30% or more of their income on housing.
+**Predictors:**
+
   - Median household income
   - Median monthly rent
 
 **New Variables/Groups Defined**
+**Income group:** Neighbourhoods divided into three groups based on median household income:
 
-- **Income group:** Neighbourhoods divided into three groups based on median household income:
   - Low: Below $76,500
   - Middle: $76,500 to below $94,750
   - High: $94,750 and above
 
-**Approach**
-
-- Use two scatterplots with overall trend lines to examine the relationships between housing stress and income, and housing stress and rent.
-- Colour points by income group in the rent scatterplot.
-- Compare the number of neighbourhoods and the mean, median, and maximum housing stress across the three income groups.
-
+**Approach**: We compare housing stress with income and with rent using two scatterplots, each with an overall trend line. On the rent plot, points are coloured by income group. We then compare the number of neighbourhoods and the mean, median and maximum housing stress in each income group.
 ## Q2: Visualization
 
 ```{r q2-plots, fig.width=11, fig.height=4.5, out.width="100%"}
