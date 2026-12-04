@@ -113,7 +113,7 @@ p1q1 <- ggplot(
     title = "University education\nand household income",
     x = "Residents aged 25–64 with a\nuniversity degree (%)",
     y = "Median annual household\nincome (CA$)",
-    caption = "Y-axis limited to $250,000\nreduce the visual impact of\nextreme outliers."
+    caption = "Y-axis limited to $250,000\nto reduce the visual impact of\nextreme outliers."
   )
 
 # Plot 2
