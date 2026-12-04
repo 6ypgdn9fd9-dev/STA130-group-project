@@ -1,7 +1,7 @@
 ---
 title: "Income and Living Standards Across Toronto's 158 Neighbourhoods"
 author: "Emily Chen, Alex Ordonez, Jocelyn Yao, Beckett Liu | TUT0207-E."
-date: 11/23/2026
+date: 12/03/2026
 format:
   beamer:
     theme: Madrid
