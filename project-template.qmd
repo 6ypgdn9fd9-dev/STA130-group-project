@@ -373,7 +373,7 @@ q3_direction <- function(group) {
 
 - **Role of population density:** Low-density neighbourhoods are both wealthier and have more parkland on average than medium- and high-density neighbourhoods. This suggests that population density is more closely associated with parkland distribution than income alone.
 
-## Question #4: Alex Ordonez - Income disparities and association of higher rates of suicide and overdose incidents. 
+## Question #4: Alex Ordonez - Income disparities and association with higher rates of suicide and overdose incidents 
 This question examines whether lower income is linked to worse health and safety outcomes in terms of suicide and overdose incidents in a neighbourhood.
 
 **Why should the City of Toronto care?**
@@ -382,10 +382,11 @@ The City of Toronto could see this information as crucial, as knowing which neig
 
 ## Q4: Variables & Approach
 Variables used: 
-median household income - explanatory variable 
-Income group (mutated) - explanatory variable this is a new variable created which splits median income into four different quatiles: "Lowest 25%", "Lower-middle", and "Highest 25%". 
-Suicide related rate 2025 - response variable 
-overdose rate 2025 - response variable 
+
+- Median household income - explanatory variable
+- Income group - explanatory variable; this is a new variable which splits median income into four quartiles: "Lowest 25%", "Lower Middle", "Upper Middle", and "Highest 25%".
+- Suicide-related rate 2025 - response variable
+- Overdose rate 2025 - response variable
 
 **Approach:** The approach taken for this question was splitting all of Toronto's 158 neighbourhoods into different income groups (quartiles) based on their median household income in 2020. Then, these groups were compared to both suicide and overdose rates across the neighbourhoods in the year 2025. These groups were compared using boxplots, summarizing the number of neighbourhoods and the median rate in each group. Medians were used because some neighbourhoods have a higher rate, which would artificially pull averages up. 
 
