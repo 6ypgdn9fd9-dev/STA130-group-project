@@ -79,10 +79,11 @@ neighbourhoods <- toronto
 **Variables used:**
 
 Variables used:
-Degree percentage: percentage of residents aged 25–64 with a university degree; the variable is created by adding the percentage of only bachelor’s degrees, master’s degrees, doctorate degrees, and medicine degrees.
-Median household income: median household income in Canadian dollars.
-Low income percentage: percentage of residents classified as “low income” by the after-tax Low-income Measure.
-Education group: low, medium, and high education groups with approximately equal neighbourhoods
+
+- Degree percentage: percentage of residents aged 25–64 with a university degree; the variable is created by adding the percentage of only bachelor’s degrees, master’s degrees, doctorate degrees, and medicine degrees.
+- Median household income: median household income in Canadian dollars.
+- Low income percentage: percentage of residents classified as “low income” by the after-tax Low-income Measure.
+- Education group: low, medium, and high education groups with approximately equal neighbourhoods
 
 ## Q1: Visualization
 
@@ -452,7 +453,7 @@ Q4: A limitation present in the data compared is the different years they were t
 
 - **Q1:** The academic field of the degree should be included since some degrees may be associated with higher incomes than others.
 - **Q2:** We should focus more on individual household data, and also check who spends 50% or more of their income on housing.
-- **Q3:** Measure park quality and access, not only the share of land that is parkland.
+- **Q3:** Both the park quality and access should be measured.
 - **Q4:** Use income data from the same year as the 2025 rates.
 
 **Connection to Theme:** Lower-income neighbourhoods do not do worse on every measure. Income is linked to education and to suicide-related and overdose rates. Housing stress follows rent, and parkland follows population density. Income alone therefore does not decide living standards, and the City should look at it together with rent and density. These are patterns across neighbourhoods, not causes.
