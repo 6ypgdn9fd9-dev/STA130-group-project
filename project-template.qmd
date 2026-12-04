@@ -451,7 +451,7 @@ Q4: A limitation present in the data compared is the different years they were t
 **Future Directions:**
 
 - **Q1:** The academic field of the degree should be included since some degrees may be associated with higher incomes than others.
-- **Q2:** Use household-level data and a measure of severe housing stress (50% or more of income on housing).
+- **Q2:** We should focus more on individual household data, and also check who spends 50% or more of their income on housing.
 - **Q3:** Measure park quality and access, not only the share of land that is parkland.
 - **Q4:** Use income data from the same year as the 2025 rates, and adjust for visitors, since rates can look inflated downtown.
 
