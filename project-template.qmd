@@ -374,7 +374,11 @@ q3_direction <- function(group) {
 - **Role of population density:** Low-density neighbourhoods are both wealthier and have more parkland on average than medium- and high-density neighbourhoods. This suggests that population density is more closely associated with parkland distribution than income alone.
 
 ## Question #4: Alex Ordonez - Income disparities and association of higher rates of suicide and overdose incidents. 
-This question examines whether lower income is linked to worst health and safety outcomes in terms of suicide and overdose incidents in a neighborhood. The city of Toronto could see this information as crucial as it allows insight into knowing which neighborhoods have higher suicide and overdose related incidents helping which areas need higher levels of mental health services, support groups, etc. 
+This question examines whether lower income is linked to worse health and safety outcomes in terms of suicide and overdose incidents in a neighbourhood.
+
+**Why should the City of Toronto care?**
+
+The City of Toronto could see this information as crucial, as knowing which neighbourhoods have higher suicide and overdose related incidents helps identify which areas need higher levels of mental health services, support groups, etc.
 
 ## Q4: Variables & Approach
 Variables used: 
@@ -383,7 +387,7 @@ Income group (mutated) - explanatory variable this is a new variable created whi
 Suicide related rate 2025 - response variable 
 overdose rate 2025 - response variable 
 
-Approach: The approach taken for this question was spliting all of Torontos 158 neighbourhoods into different income groups (quatiles) which was based on their median household income in 2020. Then, these groups were compared to both suicide and overdose rates across the neighbourhoods in the year 2025. These groups were compared using boxplots, summarizing the number of neighbourhoods and the mediate rate in each group. Medians were used becuase some naighbourhoods have a higher rate which would artifically pull averages up. 
+**Approach:** The approach taken for this question was splitting all of Toronto's 158 neighbourhoods into different income groups (quartiles) based on their median household income in 2020. Then, these groups were compared to both suicide and overdose rates across the neighbourhoods in the year 2025. These groups were compared using boxplots, summarizing the number of neighbourhoods and the median rate in each group. Medians were used because some neighbourhoods have a higher rate, which would artificially pull averages up. 
 
 ## Q4: Visualization
 ```{r q4-plots, fig.width=10, fig.height=4, out.width="100%"}
@@ -426,11 +430,11 @@ Q4_data |>
 ```
 
 ## Insights for Q4
-**Suicide-related calls:** The Lowest income neighbourhoods had the highest suicide related median rate with a findings of 321.8 per 100,000 residents; this is much higher compared to the findings in the highest income group which has a findings of 211.4 per 100,000 residents. These two contrasts have around a 1.5x difference. The two middle income groups have a findings of 252.1 and 275.2. 
+**Suicide-related calls:** The lowest-income neighbourhoods had the highest median suicide-related rate, at 321.8 per 100,000 residents; this is much higher than the highest-income group, at 211.4 per 100,000 residents, which is around a 1.5x difference. The two middle income groups had rates of 252.1 and 275.2.
 
-**Overdose calls:** The overdose gap for the Lowest income group had a median rate of 51.6 per 100,000 residence; which is around double the highest income group which has around 25.4. The middle groups had 39.4 and 45.6 
+**Overdose calls:** The lowest-income group had a median overdose rate of 51.6 per 100,000 residents, which is around double the highest-income group at 25.4. The middle groups had 39.4 and 45.6.
 
-**Overall findings:** Both of the rates were found to be highest in the lowest-income group and lowest in the highest income group. It is important to note that the pattern was not completely in unision, as the upper middle group had higher rates than the lower middle group on both of the measures. There is also overlap alot on the boxplots. 
+**Overall findings:** Both rates were highest in the lowest-income group and lowest in the highest-income group. It is important to note that the pattern was not completely consistent, as the upper middle group had higher rates than the lower middle group on both measures. There is also a lot of overlap in the boxplots.
 
 ## Overall Limitations
 
