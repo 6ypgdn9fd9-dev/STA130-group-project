@@ -164,15 +164,18 @@ As a remark, these results do not prove that earning a degree causes higher inco
 
 ## Question #2: Jocelyn Yao - To what extent are neighbourhood median household income and median monthly rent associated with the percentage of renters spending above 30% of income on housing?
 
-Why would the City of Toronto care?  
+**Why would the City of Toronto care?**
 - Knowing whether rent or income better predicts which neighbourhoods have the most stressed renters helps the City decide where rental support are most needed.
 
 ## Q2: Variables & Approach
-Variables used
+
+**Variables used**
 - Outcome Variable: Housing stress, the percentage of renters in each neighbourhood who spend 30% or more of their income on housing
 - Predictors: Median household income, Median monthly rent
-New variables/groups defined:
-- income_group, a three-level grouping of neighbourhoods by median household income: Low (below $76,500), Middle ($76,500 to below $94,750) and High ($94,750 and above)
+**New variables/groups defined**
+- income group, a three-level grouping of neighbourhoods by median household income: Low (below $76,500), Middle ($76,500 to below $94,750) and High ($94,750 and above)
+**Approach**
+- We compare housing stress with income and with rent using two scatterplots, each with an overall trend line. On the rent plot, points are coloured by income group. We then compare the number of neighbourhoods and the mean, median and maximum housing stress in each income group.
 
 ## Q2: Visualization
 
@@ -223,7 +226,7 @@ q2_data |>
   ) |>
   kable(caption = "Comparison of Housing Stress by Income Group")
 ```
-Insights for Q2
+**Insights for Q2**
 - Housing stress is similar in every income group, about  40% of renters spend 30% or more of their income on housing.
 - the higher the rent, the larger the share of stressed renters.
 - A few high-rent neighbourhoods are exceptions, with lower stress than expected.
