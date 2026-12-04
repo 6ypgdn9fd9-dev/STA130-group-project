@@ -165,7 +165,7 @@ As a remark, these results do not prove that earning a degree causes higher inco
 ## Question #2: Jocelyn Yao - To what extent are neighbourhood median household income and median monthly rent associated with the percentage of renters spending above 30% of income on housing?
 
 **Why would the City of Toronto care?**
-- Knowing whether rent or income better predicts which neighbourhoods have the most stressed renters helps the City decide where rental support are most needed.
+- Knowing whether rent or income better predicts housing stress across neighbourhoods helps the City identify where rental support is most needed.
 
 ## Q2: Variables & Approach
 
